@@ -3,6 +3,7 @@
 *.avi
 *.mov
 *.mkv
+*.mp3
 
 # Ignore large data files
 *.zip
